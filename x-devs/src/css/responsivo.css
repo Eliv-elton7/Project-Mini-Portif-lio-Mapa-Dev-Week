@@ -1,0 +1,20 @@
+@media(max-width: 620px) {
+    .cabecalho {
+        padding: 30px 0;
+    }
+}
+
+.personagens-slider {
+    padding: 0 15px;
+    gap: 10px;
+}
+
+.btn-seta {
+    width: 20p;
+    height: 20p;
+    padding: 20p;
+}
+
+.lista-personagens {
+    height: 550p;
+}
